@@ -1,54 +1,46 @@
 # 👋 Hi, I'm Zhengguang Chen
 
-**Engineer by day, PC gaming by night.**
+Backend engineer. I like building things that run quietly in the background and don't need babysitting.
 
-I'm a software engineer who enjoys solving real-world problems with code and sharing what I learn along the way. Welcome to my corner of GitHub!
+## 🛠️ My Stack
 
-## 🛠️ What I Work With
+- **Backend:** Kotlin (my go-to), Java, Spring Boot
+- **Infra:** AWS, GCP, Terraform
+- **AI/ML:** Gemini via Vertex AI, prompt engineering
+- **Frontend (when needed):** Astro, TypeScript, Tailwind CSS
+- **Containers:** Kubernetes, Docker, K3s on homelab
 
-- **Infrastructure as Code**: Terraform, AWS/GCP
-- **Backend Development**: Kotlin, Java, Spring Boot
-- **Container Orchestration**: Kubernetes, Docker
-- **CI/CD**: GitHub Actions, self-hosted runners
-- **Homelab**: K3s, various automation experiments
+## 💡 How I Work
 
-## 🏠 Current Projects
+I run a homelab K3s cluster with self-hosted GitHub Actions runners — my own little CI/CD pipeline that I actually trust. I lean on Terraform for everything infra, Kotlin for everything backend, and Astro when I need something on the web that's fast and low-maintenance.
 
-- Running a homelab K3s cluster with self-hosted GitHub Actions runners
-- Building and maintaining cloud infrastructure with Terraform
-- Writing about DevOps, cloud infrastructure, and software engineering on [my blog](https://blog.cerrorism.com)
+I gravitate toward multi-cloud setups — AWS for hosting and storage, GCP when I want Gemini in the loop. Not because it's trendy, but because the right tool for the right job usually lives on a different cloud.
 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Debugging an SSL Mystery - Why Langrisser Mobile Wouldn't Let Me Log In](https://blog.cerrorism.com/blog/2025-09-04)
-- [Write a Spring Boot Application with Kotlin (Part 2)](https://blog.cerrorism.com/blog/2025-07-05)
-- [Why I Gave Up on Groovy and Moved to Kotlin DSL](https://blog.cerrorism.com/blog/2025-06-23)
-- [How to Write Better Prompts for AI](https://blog.cerrorism.com/blog/2025-06-24)
-- [Building a GitHub Self-Hosted Runner Image for Kubernetes](https://blog.cerrorism.com/blog/2025-06-25)
+- [Love of the Genre Beats All Friction: A Bilingual Localization for Pillars of Eternity](https://blog.cerrorism.com/blog/2026-03-19)
+
+**Stockadora series:**
+- [The Origin Story](https://blog.cerrorism.com/blog/2026-03-11)
+- [The Static Site Bet](https://blog.cerrorism.com/blog/2026-03-12)
+- [Kotlin for a CLI Backend: A Personal Choice, Not a Manifesto](https://blog.cerrorism.com/blog/2026-03-13)
+- [Multi-Cloud Without the Drama: AWS for Hosting, GCP for AI](https://blog.cerrorism.com/blog/2026-03-14)
+- [The Pipeline That Runs While I Sleep (and While I Game)](https://blog.cerrorism.com/blog/2026-03-15)
+- [Three Months In: What It Costs, What Broke, and Whether It Was Worth It](https://blog.cerrorism.com/blog/2026-03-16)
 <!-- BLOG-POST-LIST:END -->
 
-➡️ [Read more posts on my blog](https://blog.cerrorism.com)
+➡️ [blog.cerrorism.com](https://blog.cerrorism.com)
 
 ## 🎮 When I'm Not Coding
 
-- PC/console gaming 
-- Optimizing my homelab setup
-- Experimenting with automation
-- Breaking things with purpose (and hopefully fixing them)
+PC gaming. Mostly JRPGs and strategy games. Occasionally breaking my homelab and fixing it at 2am.
 
-## 💭 My Philosophy
+## 💭
 
 > *"Build often. Break things with purpose."*
 
-I believe in learning through hands-on experimentation, sharing knowledge openly, and that the best way to understand something is to build it yourself.
-
-## 🌐 Connect With Me
-
-- 📖 **Blog**: [blog.cerrorism.com](https://blog.cerrorism.com)
-- 💼 **LinkedIn**: [linkedin.com/in/zhengguang-chen-a4a4b430](https://www.linkedin.com/in/zhengguang-chen-a4a4b430/)
-- 📧 **Email**: cerrorism@gmail.com
-
 ---
 
-*Thanks for stopping by! Feel free to explore my repositories and don't hesitate to reach out if you want to chat about tech, homelab setups, or have any questions about my projects.*
+- 📧 cerrorism@gmail.com
+- 📖 [blog.cerrorism.com](https://blog.cerrorism.com)
