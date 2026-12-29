@@ -4,7 +4,7 @@ I'm a software engineer, Rust enthusiast, and lifelong fan of RPGs and strategy 
 
 ## 🎮 Wikidora
 
-I started building unofficial game wikis so I could look things up while playing. Somewhere along the way, I went from looking up skills to writing a combat simulator to see if I could solve tactical puzzles automatically.
+I build unofficial wikis for games I love. For Fire Emblem Heroes, I also built a combat simulator to search for solutions to tactical puzzles.
 
 ### [Fire Emblem Heroes](https://feh.wikidora.com/)
 
