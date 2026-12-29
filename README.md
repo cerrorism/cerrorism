@@ -1,46 +1,49 @@
 # 👋 Hi, I'm Zhengguang Chen
 
-Backend engineer. I like building things that run quietly in the background and don't need babysitting.
+I'm a software engineer, Rust enthusiast, and lifelong fan of RPGs and strategy games. I build backend systems, desktop tools, and increasingly complicated simulations of games I should probably just be playing.
 
-## 🛠️ My Stack
+## 🎮 Wikidora
 
-- **Backend:** Kotlin (my go-to), Java, Spring Boot
-- **Infra:** AWS, GCP, Terraform
-- **AI/ML:** Gemini via Vertex AI, prompt engineering
-- **Frontend (when needed):** Astro, TypeScript, Tailwind CSS
-- **Containers:** Kubernetes, Docker, K3s on homelab
+I started building unofficial game wikis so I could look things up while playing. Somewhere along the way, I went from looking up skills to writing a combat simulator to see if I could solve tactical puzzles automatically.
 
-## 💡 How I Work
+### [Fire Emblem Heroes](https://feh.wikidora.com/)
 
-I run a homelab K3s cluster with self-hosted GitHub Actions runners — my own little CI/CD pipeline that I actually trust. I lean on Terraform for everything infra, Kotlin for everything backend, and Astro when I need something on the web that's fast and low-maintenance.
+Look up a hero's skills, explore maps, or work through a Tactics Drill. I write for casual PvE players who want to get more out of their favorite heroes. Available in Chinese, Japanese, and English.
 
-I gravitate toward multi-cloud setups — AWS for hosting and storage, GCP when I want Gemini in the loop. Not because it's trendy, but because the right tool for the right job usually lives on a different cloud.
+### [Langrisser](https://langrisser.wikidora.com/)
 
-## 📝 Latest Blog Posts
+Plan a hero's upgrades, compare soldiers and equipment, or scout the terrain, enemies, and victory conditions across thousands of PvE battles. Available in Chinese and English.
 
-<!-- BLOG-POST-LIST:START -->
-- [Love of the Genre Beats All Friction: A Bilingual Localization for Pillars of Eternity](https://blog.cerrorism.com/blog/2026-03-19)
+## 🦀 Open Source Projects
 
-**Stockadora series:**
-- [The Origin Story](https://blog.cerrorism.com/blog/2026-03-11)
-- [The Static Site Bet](https://blog.cerrorism.com/blog/2026-03-12)
-- [Kotlin for a CLI Backend: A Personal Choice, Not a Manifesto](https://blog.cerrorism.com/blog/2026-03-13)
-- [Multi-Cloud Without the Drama: AWS for Hosting, GCP for AI](https://blog.cerrorism.com/blog/2026-03-14)
-- [The Pipeline That Runs While I Sleep (and While I Game)](https://blog.cerrorism.com/blog/2026-03-15)
-- [Three Months In: What It Costs, What Broke, and Whether It Was Worth It](https://blog.cerrorism.com/blog/2026-03-16)
-<!-- BLOG-POST-LIST:END -->
+I built three save editors with Rust and egui. Each one focuses on the things I actually want to change during a playthrough.
 
-➡️ [blog.cerrorism.com](https://blog.cerrorism.com)
+- [Divinity: Original Sin 2](https://github.com/cerrorism/dos-2-editor) — Edit items and character attributes in the Definitive Edition.
+- [Baldur's Gate II](https://github.com/cerrorism/bg2-editor) — Edit characters, inventory, and spellbooks in the Enhanced Editions of BG1 and BG2.
+- [The Legend of Sword and Fairy (仙劍奇俠傳)](https://github.com/cerrorism/pal-editor) — Edit saves from the 1995 classic with a single Windows executable.
 
-## 🎮 When I'm Not Coding
+I also work on a [bilingual localization of Pillars of Eternity](https://github.com/cerrorism/poe-localization) that keeps the original English visible alongside Chinese where it helps.
 
-PC gaming. Mostly JRPGs and strategy games. Occasionally breaking my homelab and fixing it at 2am.
+## 🛠️ Tech Stack
 
-## 💭
+I reach for **Rust** for new services, command-line tools, and data pipelines. I also work with Kotlin, Java, and Spring Boot. For user interfaces, I use egui and eframe on the desktop, and TypeScript, Astro, or Zola on the web.
 
-> *"Build often. Break things with purpose."*
+## 🧪 What I'm Exploring
 
----
+- How much faster can a tactical puzzle solver run if it copies less battle state and searches in parallel?
+- How can coding agents share project context and run independent checks without duplicating work?
 
-- 📧 cerrorism@gmail.com
-- 📖 [blog.cerrorism.com](https://blog.cerrorism.com)
+## 🏠 Homelab & Infrastructure
+
+I run a K3s cluster at home with self-hosted GitHub Actions runners. I use Terraform to manage infrastructure across AWS and GCP. I like building things that run quietly in the background and don't need babysitting.
+
+## 📝 Selected Writing
+
+- [Building a bilingual localization for Pillars of Eternity](https://blog.cerrorism.com/blog/2026-03-19)
+- [Stockadora, a six-part series](https://blog.cerrorism.com/blog/2026-03-11) — From the first static site to the cost of running it three months later.
+
+## 🎲 Beyond Code
+
+I play JRPGs and strategy games. Occasionally I break my homelab and fix it at 2am.
+
+[Blog](https://blog.cerrorism.com/) · [Email](mailto:cerrorism@gmail.com)
